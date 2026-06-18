@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:practice/Radio_Button/radio_button.dart';
+import 'package:practice/Radio_Button2/radio.dart';
 
 void main() {
   runApp(const MyApp());
@@ -17,7 +18,7 @@ class _MyAppstate extends State<MyApp> {
   Widget build(BuildContext context) {
     return MaterialApp(
       theme: ThemeData(colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple)),
-      home: RadioButton(),
+      home: radioButton1(),
     );
   }
 }
